@@ -3,6 +3,8 @@
 Aplikasi Streamlit untuk memprediksi kategori beban listrik
 (`Light_Load` / `Medium_Load` / `Maximum_Load`) pada industri baja.
 
+Link Deployment: https://klasifikasi-baja.streamlit.app
+
 ## Proses Deployment
 
 ### 1. Membuat virtual environment
